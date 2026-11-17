@@ -1,0 +1,6 @@
+name: FamilyBook
+version: 1.0.0
+main: lan.book.FamilyBook
+api-version: '26.3'
+author: family
+description: Unlocks the whole recipe book and stops phantoms from spawning.

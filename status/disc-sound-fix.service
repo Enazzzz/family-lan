@@ -1,0 +1,7 @@
+[Unit]
+Description=Rewrite custom discs into ordinary mono sounds
+After=minecraft.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/sbin/disc-sound-fix.py

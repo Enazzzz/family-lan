@@ -1,0 +1,16 @@
+name: FamilyDesk
+version: 1.1.0
+main: lan.desk.FamilyDesk
+api-version: '26.3'
+author: family
+description: Records where people walk, and lets the house website send chat and run commands.
+commands:
+  guest:
+    description: The next Bedrock player joins as this name
+    usage: /guest <name>
+    permission: familydesk.guest
+permissions:
+  familydesk.guest:
+    description: Switch the next Bedrock join to another name
+    default: true
+

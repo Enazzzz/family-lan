@@ -1,0 +1,9 @@
+[Unit]
+Description=Watch for a shutdown request from the status page
+
+[Path]
+PathExists=/run/lan-status/shutdown-request
+Unit=lan-shutdown.service
+
+[Install]
+WantedBy=multi-user.target

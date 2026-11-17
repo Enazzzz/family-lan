@@ -1,0 +1,16 @@
+[Unit]
+Description=Java resource pack for the model test
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=status
+Group=status
+ExecStart=/usr/bin/python3 /usr/local/sbin/family-pack.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,5 @@
+name: FamilyAnvil
+version: 1.0.0
+main: lan.anvil.FamilyAnvil
+api-version: '26.3'
+description: Removes the anvil Too Expensive level cap.

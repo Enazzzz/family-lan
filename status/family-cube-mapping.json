@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:barrier": [
+      {
+        "type": "definition",
+        "model": "lan:family_cube",
+        "bedrock_identifier": "geyser_mc:family_cube",
+        "display_name": "Custom cube",
+        "bedrock_options": {
+          "icon": "geyser_mc:family_cube",
+          "display_handheld": true
+        }
+      }
+    ]
+  }
+}

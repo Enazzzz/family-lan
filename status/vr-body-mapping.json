@@ -1,0 +1,36 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:barrier": [
+      {
+        "type": "definition",
+        "model": "lan:vr_head",
+        "bedrock_identifier": "geyser_mc:vr_head",
+        "display_name": "VR head",
+        "bedrock_options": {
+          "icon": "steve"
+        }
+      }
+    ],
+    "minecraft:structure_void": [
+      {
+        "type": "definition",
+        "model": "lan:vr_right_arm",
+        "bedrock_identifier": "geyser_mc:vr_right_arm",
+        "display_name": "VR right arm",
+        "bedrock_options": {
+          "icon": "steve"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "lan:vr_left_arm",
+        "bedrock_identifier": "geyser_mc:vr_left_arm",
+        "display_name": "VR left arm",
+        "bedrock_options": {
+          "icon": "steve"
+        }
+      }
+    ]
+  }
+}

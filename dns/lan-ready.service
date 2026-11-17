@@ -1,0 +1,18 @@
+[Unit]
+Description=Wait until the LAN address is configured
+After=network.target
+Before=dnsmasq.service minecraft.service lan-status.service minecraft-power.service
+StartLimitIntervalSec=300
+StartLimitBurst=30
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/sbin/wait-for-lan.py
+RemainAfterExit=yes
+TimeoutStartSec=90
+# A failed wait must not end the boot. Wi-Fi can associate after the first try.
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

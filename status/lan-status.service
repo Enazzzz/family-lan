@@ -1,0 +1,20 @@
+[Unit]
+Description=Read-only LAN status page
+After=network-online.target lan-ready.service
+Wants=network-online.target lan-ready.service
+
+[Service]
+Type=simple
+User=status
+Group=status
+ExecStart=/usr/bin/python3 /usr/local/sbin/lan-status.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+RuntimeDirectory=lan-status
+
+[Install]
+WantedBy=multi-user.target

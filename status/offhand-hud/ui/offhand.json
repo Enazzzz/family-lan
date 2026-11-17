@@ -1,0 +1,121 @@
+{
+	"namespace": "family_offhand",
+	"slot": {
+		"type": "panel",
+		"size": [29, 24],
+		"anchor_from": "right_middle",
+		"anchor_to": "left_middle",
+		"offset": [-32, 0],
+		"layer": 12,
+		"$update_string": "geyseropt:offhand:",
+		"controls": [
+			{
+				"data@family_offhand.data": {}
+			},
+			{
+				"frame": {
+					"type": "image",
+					"texture": "textures/family/offhand_slot",
+					"size": [29, 24],
+					"layer": 1,
+					"bindings": [
+						{
+							"binding_type": "view",
+							"source_control_name": "data",
+							"resolve_sibling_scope": true,
+							"source_property_name": "(#preserved_text - $update_string)",
+							"target_property_name": "#texto"
+						},
+						{
+							"binding_type": "view",
+							"source_property_name": "(not (((#texto - ('%.3s' * #texto)) * 1) = 0))",
+							"target_property_name": "#visible"
+						}
+					]
+				}
+			},
+			{
+				"icon": {
+					"type": "custom",
+					"renderer": "inventory_item_renderer",
+					"size": [16, 16],
+					"anchor_from": "center",
+					"anchor_to": "center",
+					"offset": [0, -1],
+					"layer": 4,
+					"bindings": [
+						{
+							"binding_type": "view",
+							"source_control_name": "data",
+							"resolve_sibling_scope": true,
+							"source_property_name": "(#preserved_text - $update_string)",
+							"target_property_name": "#texto"
+						},
+						{
+							"binding_type": "view",
+							"source_property_name": "((#texto - ('%.3s' * #texto)) * 1)",
+							"target_property_name": "#item_id_aux"
+						},
+						{
+							"binding_type": "view",
+							"source_property_name": "(not (#item_id_aux = 0))",
+							"target_property_name": "#visible"
+						}
+					]
+				}
+			},
+			{
+				"count": {
+					"type": "label",
+					"color": [1, 1, 1],
+					"shadow": true,
+					"anchor_from": "bottom_right",
+					"anchor_to": "bottom_right",
+					"offset": [-2, -1],
+					"layer": 8,
+					"font_scale_factor": 0.8,
+					"localize": false,
+					"bindings": [
+						{
+							"binding_type": "view",
+							"source_control_name": "data",
+							"resolve_sibling_scope": true,
+							"source_property_name": "(#preserved_text - $update_string)",
+							"target_property_name": "#texto"
+						},
+						{
+							"binding_type": "view",
+							"source_property_name": "(('%.3s' * #texto) * 1)",
+							"target_property_name": "#text"
+						},
+						{
+							"binding_type": "view",
+							"source_property_name": "((('%.3s' * #texto) * 1) > 1)",
+							"target_property_name": "#visible"
+						}
+					]
+				}
+			}
+		]
+	},
+	"data": {
+		"type": "panel",
+		"size": [0, 0],
+		"bindings": [
+			{
+				"binding_name": "#tip_text",
+				"binding_condition": "always"
+			},
+			{
+				"binding_name": "#tip_text",
+				"binding_name_override": "#preserved_text",
+				"binding_condition": "visibility_changed"
+			},
+			{
+				"binding_type": "view",
+				"source_property_name": "(not (#tip_text = #preserved_text) and not ((#tip_text - $update_string) = #tip_text))",
+				"target_property_name": "#visible"
+			}
+		]
+	}
+}

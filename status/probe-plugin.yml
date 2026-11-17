@@ -1,0 +1,11 @@
+name: BedrockProbe
+version: 1.0.0
+main: lan.probe.BedrockProbe
+api-version: '26.3'
+depend: [floodgate]
+author: family
+description: Temporary menu that tries plugin screens on a PS5.
+commands:
+  probe:
+    description: Open the Bedrock boundary tests
+    usage: /probe

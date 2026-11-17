@@ -1,0 +1,16 @@
+name: VrBody
+version: 1.1.2
+main: lan.vr.VrBody
+api-version: '26.3'
+depend: [Vivecraft-Spigot-Extension, floodgate]
+author: family
+description: Shows a VR player's head and hands to Bedrock while they are in VR.
+commands:
+  vrbody:
+    description: Place a stand-in head and arms so Bedrock can see the model without a headset
+    usage: /vrbody test
+    permission: vrbody.test
+permissions:
+  vrbody.test:
+    description: Toggle the stand-in VR body
+    default: true

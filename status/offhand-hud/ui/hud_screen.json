@@ -1,0 +1,16 @@
+{
+	"namespace": "hud",
+	"hotbar_start_cap": {
+		"modifications": [
+			{
+				"array_name": "controls",
+				"operation": "insert_front",
+				"value": [
+					{
+						"family_offhand@family_offhand.slot": {}
+					}
+				]
+			}
+		]
+	}
+}

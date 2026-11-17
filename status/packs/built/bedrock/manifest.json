@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "VR body",
+    "description": "Steve's head and arms for a VR player.",
+    "uuid": "6f0c1a0e-7b2d-4f1a-9c33-2a6e5b8d4c11",
+    "version": [
+      1,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      50
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "9c4e2b7a-1d55-4e88-a0f6-7b3c2d9e6a44",
+      "version": [
+        1,
+        1,
+        0
+      ]
+    }
+  ]
+}

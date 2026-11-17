@@ -1,0 +1,7 @@
+name: FamilyReplay
+version: 1.0.0
+main: lan.replay.FamilyReplay
+api-version: '26.3'
+depend: [AdvancedReplay]
+author: family
+description: Starts a replay when someone joins and saves it when the visit ends.

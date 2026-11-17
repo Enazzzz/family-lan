@@ -1,0 +1,6 @@
+name: GiveGrass
+version: 1.0.0
+main: lan.grass.GiveGrass
+api-version: '26.3'
+author: family
+description: Gives 3n4z one grass block, once.

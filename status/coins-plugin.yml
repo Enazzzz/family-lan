@@ -1,0 +1,19 @@
+name: FamilyCoins
+version: 1.0.0
+main: lan.coins.FamilyCoins
+api-version: '26.3'
+depend: [Vault]
+loadbefore: [ChestShop, AuctionHouse]
+load: STARTUP
+author: family
+description: Test coins, one chest shop, and the custom cube.
+commands:
+  money:
+    description: Show your coins
+    usage: /money
+  pay:
+    description: Give coins to another player
+    usage: /pay <name> <amount>
+  model:
+    description: Get another custom-cube flint
+    usage: /model

@@ -1,0 +1,7 @@
+[Unit]
+Description=Save the Minecraft world and power off
+After=minecraft.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/lan-shutdown.sh

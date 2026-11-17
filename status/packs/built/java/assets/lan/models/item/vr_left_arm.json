@@ -1,0 +1,111 @@
+{
+  "textures": {
+    "skin": "lan:item/steve"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        2,
+        6
+      ],
+      "to": [
+        10,
+        14,
+        10
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            9.0,
+            12.0,
+            10.0,
+            13.0
+          ],
+          "texture": "#skin"
+        },
+        "down": {
+          "uv": [
+            10.0,
+            12.0,
+            11.0,
+            13.0
+          ],
+          "texture": "#skin"
+        },
+        "west": {
+          "uv": [
+            8.0,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#skin"
+        },
+        "north": {
+          "uv": [
+            9.0,
+            13.0,
+            10.0,
+            16.0
+          ],
+          "texture": "#skin"
+        },
+        "east": {
+          "uv": [
+            10.0,
+            13.0,
+            11.0,
+            16.0
+          ],
+          "texture": "#skin"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            13.0,
+            12.0,
+            16.0
+          ],
+          "texture": "#skin"
+        }
+      }
+    }
+  ],
+  "display": {
+    "head": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

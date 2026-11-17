@@ -1,0 +1,7 @@
+name: IdleGuard
+version: 1.3.0
+main: lan.idle.IdleGuard
+api-version: '26.3'
+depend: [Geyser-Spigot]
+author: family
+description: Pauses time and world activity while nobody is online.

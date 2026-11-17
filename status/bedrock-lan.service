@@ -1,0 +1,12 @@
+[Unit]
+Description=Show the family world in the PlayStation LAN list
+After=network-online.target minecraft.service
+
+[Service]
+ExecStart=/opt/minecraft/bedrockproxy/bedrockproxy --remote 127.0.0.1:19132 --bind 127.0.0.1:19140 --media-client-address 192.168.0.227 --media-upstream-address 127.0.0.1 --lan-discover :7551 --lan-auth both --motd "Family World"
+Restart=on-failure
+User=minecraft
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

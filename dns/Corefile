@@ -1,0 +1,11 @@
+# Lifeboat featured-server name -> the Ubuntu Paper/Geyser host. Everything else forwards normally.
+.:53 {
+	hosts {
+		192.168.0.227 mco.lbsg.net
+		192.168.0.227 play.lbsg.net
+		fallthrough
+	}
+	forward . 192.168.0.1
+	log
+	errors
+}

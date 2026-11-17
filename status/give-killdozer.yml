@@ -1,0 +1,6 @@
+name: GiveKilldozer
+version: 1.0.0
+main: lan.disc.GiveKilldozer
+api-version: '26.3'
+depend: [peyajCustomDisc]
+description: Gives 3n4z the Killdozer disc once.

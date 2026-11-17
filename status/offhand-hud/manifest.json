@@ -1,0 +1,17 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "Family Offhand",
+		"description": "Shows the offhand item to the left of the hotbar.",
+		"uuid": "c1d4e8a0-6b21-4f73-9a55-1e7c3d90b812",
+		"version": [1, 0, 3],
+		"min_engine_version": [1, 21, 0]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "d2e5f9b1-7c32-4084-ab66-2f8d4ea1c923",
+			"version": [1, 0, 3]
+		}
+	]
+}

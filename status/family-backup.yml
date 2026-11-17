@@ -1,0 +1,6 @@
+name: FamilyBackup
+version: 1.0.0
+main: lan.backup.FamilyBackup
+api-version: '26.3'
+depend: [Backuper]
+description: Backs up while people are playing, once after the world rests, and thins old copies.

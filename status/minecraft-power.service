@@ -1,0 +1,14 @@
+[Unit]
+Description=CPU power profile for an idle Minecraft server
+After=lan-ready.service minecraft.service
+Wants=minecraft.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/sbin/minecraft-power.py
+Restart=on-failure
+RestartSec=3
+RuntimeDirectory=minecraft-power
+
+[Install]
+WantedBy=multi-user.target

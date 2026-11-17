@@ -1,0 +1,527 @@
+{
+  "music.game": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.creative": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.badlands": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.bamboo_jungle": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.cherry_grove": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.deep_dark": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.desert": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.dripstone_caves": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.flower_forest": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.forest": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.frozen_peaks": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.grove": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.jagged_peaks": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.jungle": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.lush_caves": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.meadow": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.old_growth_taiga": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.snowy_slopes": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.sparse_jungle": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.stony_peaks": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  },
+  "music.overworld.swamp": {
+    "replace": false,
+    "sounds": [
+      {
+        "name": "minecraft:music/murcof_camino",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_recuerdos",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rostro",
+        "stream": true,
+        "weight": 1
+      },
+      {
+        "name": "minecraft:music/murcof_rios",
+        "stream": true,
+        "weight": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+name: FamilyRails
+version: 1.0.0
+main: lan.rails.FamilyRails
+api-version: '26.3'
+description: Minecart chunks, nether cart portals, and a mineable nether roof.
