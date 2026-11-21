@@ -24,7 +24,9 @@ Matching `*.yml` files are Bukkit `plugin.yml` descriptors. `compile-*.py` / `in
 
 ## Systemd units in this folder
 
-`lan-status.service`, `bedrock-lan.service`, `minecraft-power.service`, `lan-shutdown.service`, `family-pack.service`, disc-sound helpers
+`lan-status.service`, `bedrock-lan.service`, `minecraft-power.service`, `lan-shutdown.service`, `family-pack.service`, `family-update.timer`, disc-sound helpers
+
+`family-restore.py` lists/drills/restores Backuper zips. Install as `/usr/local/sbin/family-restore.py`. See [docs/RESTORE.md](../docs/RESTORE.md).
 
 ## Status page
 

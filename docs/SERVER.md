@@ -17,6 +17,7 @@ Pulled from the house host. LAN-only; do not expose management secrets or SSH cr
 - Protocol 777, world version 5023
 - Heap: `-Xms5G -Xmx6G`, G1GC (Aikar-style flags in the unit file)
 - World folder: `world` (LevelName `world`). Keep `world-throwaway` untouched.
+- Restore procedure: [RESTORE.md](RESTORE.md). Drill unpacks to `world-restore-drill`. Live restore needs `FAMILY_RESTORE_LIVE=YES`.
 
 ## `server.properties` (high signal)
 
