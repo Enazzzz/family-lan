@@ -4,7 +4,8 @@ Pulled from the house host. LAN-only; do not expose management secrets or SSH cr
 
 ## Host
 
-- Ubuntu (`richese`), OpenJDK **25**
+- Ubuntu (`richese`), OpenJDK **25.0.5.1** (Java4Shell patch)
+- Daily `family-update.timer` at 12:00 UTC: security packages, then Minecraft restart if Java changed or on Monday
 - Root: `/opt/minecraft`
 - systemd user: `minecraft`
 - Service: `minecraft.service` (after `lan-ready.service`)
@@ -28,6 +29,7 @@ Pulled from the house host. LAN-only; do not expose management secrets or SSH cr
 ## Bedrock
 
 - Custom **Geyser-Spigot** from [`geyser-splitscreen`](https://github.com/Enazzzz/geyser-splitscreen)
+- Geyser waits for Mojang discovery before loading encryption; Java stays up if WAN is down
 - Floodgate username prefix `.`
 - UDP/TCP **19132** (RakNet), UDP **19133** (NetherNet)
 - Transport `both`, signaling `builtin`, auth `floodgate`
@@ -51,5 +53,6 @@ BlueMap (`:8100`), Chunky, Backuper, DeadChest, GSit, LuckPerms, Plan (`:8804`),
 | `bedrock-lan` | PS5 LAN list |
 | `minecraft-power` | Idle CPU profile |
 | `lan-shutdown` | Save + power off |
+| `family-update.timer` | Daily security upgrades + Minecraft bounce |
 
 Desk HTTP is localhost `:8094` (`POST /chat`, `POST /command`).

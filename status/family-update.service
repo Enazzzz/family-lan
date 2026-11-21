@@ -1,0 +1,8 @@
+[Unit]
+Description=Family LAN security updates and Minecraft restart
+After=network-online.target lan-ready.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/sbin/family-update.py
+Nice=10

@@ -28,7 +28,7 @@
 						},
 						{
 							"binding_type": "view",
-							"source_property_name": "(not (((#texto - ('%.3s' * #texto)) * 1) = 0))",
+							"source_property_name": "(not ((#texto - ('%.4s' * #texto)) = '0'))",
 							"target_property_name": "#visible"
 						}
 					]
@@ -53,7 +53,7 @@
 						},
 						{
 							"binding_type": "view",
-							"source_property_name": "((#texto - ('%.3s' * #texto)) * 1)",
+							"source_property_name": "((#texto - ('%.4s' * #texto)) * 1)",
 							"target_property_name": "#item_id_aux"
 						},
 						{
